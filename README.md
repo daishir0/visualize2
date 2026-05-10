@@ -62,6 +62,33 @@ Automatic mode kicks in when *type*, *content* and *output format* are all deriv
 
 ---
 
+## Samples
+
+A working sample for each method × output format lives under [`samples/`](samples/). Each subdirectory contains the source (where applicable) plus the rendered outputs in every supported format. Clone the repo and open the files locally to see exactly what each method produces.
+
+| # | Method | Source | Outputs |
+|---|---|---|---|
+| 01 | **Plotly** | (script) | [`samples/01_plotly/revenue_dashboard.svg`](samples/01_plotly/revenue_dashboard.svg) · [`.png`](samples/01_plotly/revenue_dashboard.png) · [`.pdf`](samples/01_plotly/revenue_dashboard.pdf) |
+| 02 | **PlantUML** | [`login_sequence.puml`](samples/02_plantuml/login_sequence.puml) | [`.svg`](samples/02_plantuml/login_sequence.svg) · [`.png`](samples/02_plantuml/login_sequence.png) · [`.pdf`](samples/02_plantuml/login_sequence.pdf) |
+| 03 | **Mermaid** | [`onboarding_flow.mmd`](samples/03_mermaid/onboarding_flow.mmd) | [`.svg`](samples/03_mermaid/onboarding_flow.svg) · [`.png`](samples/03_mermaid/onboarding_flow.png) · [`.pdf`](samples/03_mermaid/onboarding_flow.pdf) |
+| 04 | **D2** | [`architecture.d2`](samples/04_d2/architecture.d2) | [`.svg`](samples/04_d2/architecture.svg) · [`.png`](samples/04_d2/architecture.png) · [`.pdf`](samples/04_d2/architecture.pdf) |
+| 05 | **Excalidraw** | — | [`architecture.excalidraw`](samples/05_excalidraw/architecture.excalidraw) (open at https://excalidraw.com → File → Open; export PNG/SVG from there) |
+| 06 | **svg-precision** | [`spec.json`](samples/06_svg_precision/spec.json) | [`data_pipeline.svg`](samples/06_svg_precision/data_pipeline.svg) · [`.png`](samples/06_svg_precision/data_pipeline.png) |
+| 07 | **matplotlib animation** | (script) | [`data_flow.mp4`](samples/07_animation/data_flow.mp4) · [`data_flow.gif`](samples/07_animation/data_flow.gif) |
+
+**What each sample shows**
+- **01 Plotly** — a revenue dashboard combining a line chart (monthly revenue) and a bar chart (MoM growth) as 2 stacked subplots with brand colors.
+- **02 PlantUML** — login sequence diagram with `alt` branch (password valid / invalid), 4 actors (User / Web / Auth / DB / TOTP).
+- **03 Mermaid** — left-to-right onboarding flowchart with branching (`new user?`, `first action?`) and a join back to the daily-use loop.
+- **04 D2** — Aurora service architecture: client → CDN → WAF → SPA → API → Postgres / Redis / Worker → S3, with `cylinder` and `cloud` shapes.
+- **05 Excalidraw** — hand-drawn-style architecture sketch (Web Client → API Gateway → Auth Svc + Postgres) editable on excalidraw.com.
+- **06 svg-precision** — minimalist data pipeline (Source → Transform → Sink) authored from a spec.json scene graph, 4px grid, gradient on the middle node.
+- **07 animation** — 4-stage pipeline (Ingest → Validate → Enrich → Store) with a packet animating through it, ease-in-out interpolation, MP4 (1200×480, 30fps) and GIF.
+
+> **Tip.** GitHub renders SVG / PNG / PDF previews in-browser (click the file). For MP4/GIF, GitHub plays them inline. For Excalidraw JSON, copy the raw content into excalidraw.com.
+
+---
+
 ## Installation
 
 This is a **Claude Code Skill** — it runs inside Claude Code (or any agent that reads `~/.claude/skills/`).
@@ -141,11 +168,19 @@ visualize2/
 │   ├── excalidraw.md        # .excalidraw JSON v2 schema
 │   ├── svg_precision.md     # SVG spec rules (4px grid, hairlines)
 │   └── animation.md         # matplotlib / Manim animation patterns
-└── scripts/
-    ├── render_plantuml.py   # plantuml.com server (no Java needed)
-    ├── render_mermaid.py    # mermaid.ink → Kroki fallback → mmdc
-    ├── render_d2.py         # local d2 → Kroki fallback
-    └── svg_to_pdf.py        # cairosvg helper
+├── scripts/
+│   ├── render_plantuml.py   # plantuml.com server (no Java needed)
+│   ├── render_mermaid.py    # mermaid.ink → Kroki fallback → mmdc
+│   ├── render_d2.py         # local d2 → Kroki fallback
+│   └── svg_to_pdf.py        # cairosvg helper
+└── samples/                 # one rendered sample per method × format
+    ├── 01_plotly/           # SVG / PNG / PDF
+    ├── 02_plantuml/         # .puml + SVG / PNG / PDF
+    ├── 03_mermaid/          # .mmd  + SVG / PNG / PDF
+    ├── 04_d2/               # .d2   + SVG / PNG / PDF
+    ├── 05_excalidraw/       # .excalidraw JSON
+    ├── 06_svg_precision/    # spec.json + SVG / PNG
+    └── 07_animation/        # MP4 / GIF
 ```
 
 ---

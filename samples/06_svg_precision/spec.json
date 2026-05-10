@@ -1,0 +1,57 @@
+{
+  "canvas": {
+    "viewBox": "0 0 480 320",
+    "width": 480,
+    "height": 320,
+    "background": "#ffffff"
+  },
+  "defs": [
+    {
+      "id": "arrowhead",
+      "type": "marker",
+      "viewBox": "0 0 10 10",
+      "refX": 8, "refY": 5,
+      "markerWidth": 6, "markerHeight": 6,
+      "orient": "auto-start-reverse",
+      "children": [
+        {"type": "path", "d": "M 0 0 L 10 5 L 0 10 z", "fill": "#0a0a0a"}
+      ]
+    },
+    {
+      "id": "grad-accent",
+      "type": "linearGradient",
+      "x1": 0, "y1": 0, "x2": 1, "y2": 1,
+      "stops": [
+        {"offset": 0, "color": "#ff5a1f"},
+        {"offset": 1, "color": "#ff8a3d"}
+      ]
+    }
+  ],
+  "scene": [
+    {
+      "type": "group",
+      "id": "data-pipeline",
+      "transform": "translate(24,24)",
+      "children": [
+        {"type": "text", "x": 0, "y": 32, "text": "DATA PIPELINE", "fill": "#ff5a1f", "fontSize": 11, "letterSpacing": 2, "fontWeight": 600},
+        {"type": "text", "x": 0, "y": 56, "text": "Source → Transform → Sink", "fill": "#0a0a0a", "fontSize": 18, "fontWeight": 700},
+
+        {"type": "rect", "x": 0,   "y": 80, "width": 96, "height": 56, "rx": 8, "fill": "#0a0a0a"},
+        {"type": "text", "x": 48, "y": 112, "text": "Source", "fill": "#ffffff", "fontSize": 14, "textAnchor": "middle"},
+
+        {"type": "rect", "x": 152, "y": 80, "width": 96, "height": 56, "rx": 8, "fill": "url(#grad-accent)"},
+        {"type": "text", "x": 200, "y": 112, "text": "Transform", "fill": "#ffffff", "fontSize": 14, "textAnchor": "middle"},
+
+        {"type": "rect", "x": 304, "y": 80, "width": 96, "height": 56, "rx": 8, "fill": "#0a0a0a"},
+        {"type": "text", "x": 352, "y": 112, "text": "Sink", "fill": "#ffffff", "fontSize": 14, "textAnchor": "middle"},
+
+        {"type": "line", "x1": 96,  "y1": 108, "x2": 152, "y2": 108, "stroke": "#0a0a0a", "strokeWidth": 2, "markerEnd": "url(#arrowhead)"},
+        {"type": "line", "x1": 248, "y1": 108, "x2": 304, "y2": 108, "stroke": "#0a0a0a", "strokeWidth": 2, "markerEnd": "url(#arrowhead)"},
+
+        {"type": "text", "x": 0,   "y": 168, "text": "PostgreSQL CDC",   "fill": "#6b6b6b", "fontSize": 11},
+        {"type": "text", "x": 200, "y": 168, "text": "dbt + Python",     "fill": "#6b6b6b", "fontSize": 11, "textAnchor": "middle"},
+        {"type": "text", "x": 400, "y": 168, "text": "Snowflake",        "fill": "#6b6b6b", "fontSize": 11, "textAnchor": "end"}
+      ]
+    }
+  ]
+}

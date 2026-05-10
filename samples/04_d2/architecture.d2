@@ -1,0 +1,31 @@
+title: Aurora — Service architecture {
+  shape: text
+  near: top-center
+  style.font-size: 24
+}
+
+Client.User: User Browser
+Edge: {
+  CDN
+  WAF
+}
+App: {
+  SPA: "Web SPA\nReact"
+  API: "API\nNode.js"
+  Worker: "Worker\nPython"
+}
+Data: {
+  Postgres: {shape: cylinder}
+  Redis:    {shape: cylinder}
+  S3:       {shape: cloud}
+}
+
+Client.User -> Edge.CDN
+Edge.CDN    -> Edge.WAF
+Edge.WAF    -> App.SPA
+App.SPA     -> App.API: "JSON / GraphQL"
+App.API     -> Data.Postgres
+App.API     -> Data.Redis
+App.API     -> App.Worker
+App.Worker  -> Data.Postgres
+App.Worker  -> Data.S3

@@ -1,0 +1,143 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "title", "type": "text", "x": 60, "y": 40, "width": 480, "height": 36,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": null, "seed": 1, "version": 1, "versionNonce": 1,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "fontSize": 28, "fontFamily": 1,
+      "text": "Service Architecture (sketch)",
+      "textAlign": "left", "verticalAlign": "top", "containerId": null,
+      "originalText": "Service Architecture (sketch)",
+      "lineHeight": 1.25, "baseline": 24
+    },
+    {
+      "id": "client", "type": "rectangle", "x": 60, "y": 120, "width": 160, "height": 80,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": {"type": 3}, "seed": 2, "version": 1, "versionNonce": 2,
+      "isDeleted": false, "boundElements": [{"id":"a1","type":"arrow"}],
+      "updated": 1, "link": null, "locked": false
+    },
+    {
+      "id": "client_label", "type": "text", "x": 90, "y": 150, "width": 100, "height": 25,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": null, "seed": 3, "version": 1, "versionNonce": 3,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "fontSize": 20, "fontFamily": 1, "text": "Web Client",
+      "textAlign": "center", "verticalAlign": "middle", "containerId": null,
+      "originalText": "Web Client", "lineHeight": 1.25, "baseline": 18
+    },
+    {
+      "id": "api", "type": "rectangle", "x": 360, "y": 120, "width": 160, "height": 80,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "#ffec99",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": {"type": 3}, "seed": 4, "version": 1, "versionNonce": 4,
+      "isDeleted": false, "boundElements": [
+        {"id":"a1","type":"arrow"}, {"id":"a2","type":"arrow"}, {"id":"a3","type":"arrow"}
+      ],
+      "updated": 1, "link": null, "locked": false
+    },
+    {
+      "id": "api_label", "type": "text", "x": 388, "y": 150, "width": 104, "height": 25,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": null, "seed": 5, "version": 1, "versionNonce": 5,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "fontSize": 20, "fontFamily": 1, "text": "API Gateway",
+      "textAlign": "center", "verticalAlign": "middle", "containerId": null,
+      "originalText": "API Gateway", "lineHeight": 1.25, "baseline": 18
+    },
+    {
+      "id": "auth", "type": "rectangle", "x": 660, "y": 40, "width": 160, "height": 80,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": {"type": 3}, "seed": 6, "version": 1, "versionNonce": 6,
+      "isDeleted": false, "boundElements": [{"id":"a2","type":"arrow"}],
+      "updated": 1, "link": null, "locked": false
+    },
+    {
+      "id": "auth_label", "type": "text", "x": 700, "y": 70, "width": 80, "height": 25,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": null, "seed": 7, "version": 1, "versionNonce": 7,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "fontSize": 20, "fontFamily": 1, "text": "Auth Svc",
+      "textAlign": "center", "verticalAlign": "middle", "containerId": null,
+      "originalText": "Auth Svc", "lineHeight": 1.25, "baseline": 18
+    },
+    {
+      "id": "db", "type": "ellipse", "x": 660, "y": 200, "width": 160, "height": 80,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": null, "seed": 8, "version": 1, "versionNonce": 8,
+      "isDeleted": false, "boundElements": [{"id":"a3","type":"arrow"}],
+      "updated": 1, "link": null, "locked": false
+    },
+    {
+      "id": "db_label", "type": "text", "x": 700, "y": 230, "width": 80, "height": 25,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 1, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": null, "seed": 9, "version": 1, "versionNonce": 9,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "fontSize": 20, "fontFamily": 1, "text": "Postgres",
+      "textAlign": "center", "verticalAlign": "middle", "containerId": null,
+      "originalText": "Postgres", "lineHeight": 1.25, "baseline": 18
+    },
+    {
+      "id": "a1", "type": "arrow", "x": 220, "y": 160, "width": 140, "height": 0,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": {"type": 2}, "seed": 10, "version": 1, "versionNonce": 10,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "startBinding": {"elementId":"client","focus":0,"gap":0},
+      "endBinding": {"elementId":"api","focus":0,"gap":0},
+      "lastCommittedPoint": null, "startArrowhead": null, "endArrowhead": "arrow",
+      "points": [[0,0],[140,0]], "elbowed": false
+    },
+    {
+      "id": "a2", "type": "arrow", "x": 520, "y": 140, "width": 140, "height": -60,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": {"type": 2}, "seed": 11, "version": 1, "versionNonce": 11,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "startBinding": {"elementId":"api","focus":0,"gap":0},
+      "endBinding": {"elementId":"auth","focus":0,"gap":0},
+      "lastCommittedPoint": null, "startArrowhead": null, "endArrowhead": "arrow",
+      "points": [[0,0],[140,-60]], "elbowed": false
+    },
+    {
+      "id": "a3", "type": "arrow", "x": 520, "y": 180, "width": 140, "height": 60,
+      "angle": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent",
+      "fillStyle": "solid", "strokeWidth": 2, "strokeStyle": "solid",
+      "roughness": 1, "opacity": 100, "groupIds": [], "frameId": null,
+      "roundness": {"type": 2}, "seed": 12, "version": 1, "versionNonce": 12,
+      "isDeleted": false, "boundElements": null, "updated": 1, "link": null,
+      "locked": false, "startBinding": {"elementId":"api","focus":0,"gap":0},
+      "endBinding": {"elementId":"db","focus":0,"gap":0},
+      "lastCommittedPoint": null, "startArrowhead": null, "endArrowhead": "arrow",
+      "points": [[0,0],[140,60]], "elbowed": false
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

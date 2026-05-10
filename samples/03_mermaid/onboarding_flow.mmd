@@ -1,0 +1,11 @@
+flowchart LR
+  A([User visits]) --> B{New user?}
+  B -- yes --> C[Sign up]
+  B -- no  --> D[Log in]
+  C --> E[Welcome tour]
+  D --> F[Dashboard]
+  E --> G{First action?}
+  G -- yes --> F
+  G -- no  --> H[Day-3 nudge]
+  H --> F
+  F --> I([Daily use])

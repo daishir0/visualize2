@@ -1,0 +1,36 @@
+@startuml
+title Login flow with 2FA
+
+skinparam backgroundColor #ffffff
+skinparam sequence {
+    ArrowColor #1e1e1e
+    LifeLineBorderColor #999999
+    ParticipantBorderColor #1e1e1e
+    ParticipantBackgroundColor #f6f6f6
+}
+
+actor User
+participant "Web App" as Web
+participant "Auth Service" as Auth
+database "User DB" as DB
+participant "TOTP Service" as TOTP
+
+User -> Web : email + password
+Web -> Auth : POST /login
+Auth -> DB : SELECT user
+DB --> Auth : user record + hash
+
+alt password valid
+    Auth -> TOTP : require code
+    TOTP --> User : push prompt
+    User -> Web : enter 6-digit code
+    Web -> Auth : POST /verify
+    Auth -> TOTP : verify code
+    TOTP --> Auth : ok
+    Auth --> Web : session token
+    Web --> User : redirect /home
+else password invalid
+    Auth --> Web : 401 Unauthorized
+    Web --> User : show error
+end
+@enduml
