@@ -1,0 +1,45 @@
+# Output artifacts (rendered diagrams, charts, animations)
+outputs/
+**/outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+.AppleDouble
+.LSOverride
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Skill packaging output
+*.skill
+
+# Local scratch
+scratch/
+tmp/
